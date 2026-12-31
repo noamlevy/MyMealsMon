@@ -1,0 +1,19 @@
+{
+  "name": "יומן תזונה חכם",
+  "short_name": "יומן תזונה",
+  "description": "מעקב ותיעוד ארוחות חכם בשמירה אישית ל-Google Drive",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "he",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "https://fonts.gstatic.com/s/e/notoemoji/latest/1f957/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
